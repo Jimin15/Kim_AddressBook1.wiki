@@ -4,7 +4,11 @@ Section D: Working Screenshots
 
 D.1) Work Instance 1:
 
--
+-Read in entries from data file followed by listing.
+
+
+
+
 
 <img width="701" alt="image" src="https://github.com/Jimin15/Kim_AddressBook1/assets/157429266/1251060d-fc06-4990-b82d-2421e2c7f6d2">
 
