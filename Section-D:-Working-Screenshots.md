@@ -1,5 +1,16 @@
 Section D: Working Screenshots
 
+
+
+D.1) Work Instance 1:
+
+-
+
+<img width="701" alt="image" src="https://github.com/Jimin15/Kim_AddressBook1/assets/157429266/1251060d-fc06-4990-b82d-2421e2c7f6d2">
+
+<img width="232" alt="image" src="https://github.com/Jimin15/Kim_AddressBook1/assets/157429266/4a619ec8-b724-40fb-b322-ec6c76d5d93c">
+
+
 -contents of data file
 
 
