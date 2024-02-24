@@ -101,3 +101,43 @@ D.2) Work Instance 2
 
 
 D.3) Work Intsance 3
+
+-doing a removal of a entry
+
+
+
+
+
+<img width="691" alt="image" src="https://github.com/Jimin15/Kim_AddressBook1/assets/157429266/68f1527a-3009-4b3b-8a66-de3105759ed3">
+
+
+
+
+
+
+
+
+-listing
+
+
+
+
+
+<img width="611" alt="image" src="https://github.com/Jimin15/Kim_AddressBook1/assets/157429266/c444e3b5-ca63-4235-b6f7-1cd538e8fa78">
+
+
+
+
+
+
+
+
+<img width="581" alt="image" src="https://github.com/Jimin15/Kim_AddressBook1/assets/157429266/e03f87f4-85db-453d-bcb9-4241e45f75b9">
+
+
+
+
+
+
+
+
