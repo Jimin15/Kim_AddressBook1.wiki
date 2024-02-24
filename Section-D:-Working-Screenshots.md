@@ -16,7 +16,13 @@ D.1) Work Instance 1:
 
 
 
-<img width="232" alt="image" src="https://github.com/Jimin15/Kim_AddressBook1/assets/157429266/4a619ec8-b724-40fb-b322-ec6c76d5d93c">
+
+
+
+
+
+
+
 
 
 
@@ -137,6 +143,21 @@ D.3) Work Intsance 3
 
 
 
+
+
+
+
+
+
+
+
+
+D.4) Work Instance 4:
+
+
+
+
+<img width="672" alt="image" src="https://github.com/Jimin15/Kim_AddressBook1/assets/157429266/63050368-4d23-4c24-9260-cd0818cc180e">
 
 
 
