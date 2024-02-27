@@ -1,3 +1,3 @@
 Section C: UML/Design
 
-https://lucid.app/lucidchart/554f65a7-26fb-4470-a23a-68a4fb8faf11/edit?invitationId=inv_6d31c10e-fcd8-494a-a21f-98153c9a25eb
+<img width="548" alt="image" src="https://github.com/Jimin15/Kim_AddressBook1/assets/157429266/770f7397-90bc-403f-b961-778dbb7d68a1">
